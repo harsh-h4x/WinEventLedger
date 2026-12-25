@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Events>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Kernel-General"/>
+      <EventID>12</EventID>
+      <TimeCreated SystemTime="2026-01-01T09:00:00.1234567Z"/>
+      <Computer>SYNTHETIC-HOST</Computer>
+    </System>
+    <EventData><Data Name="SyntheticNote">NEVER-PRINT-THIS-TEXT</Data></EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Kernel-General"/>
+      <EventID>12</EventID>
+      <TimeCreated SystemTime="2026-01-01T10:00:00Z"/>
+      <Security UserID="SYNTHETIC-ACCOUNT"/>
+    </System>
+    <RenderingInfo><Message>Demo message to be omitted</Message></RenderingInfo>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider EventSourceName="Synthetic Custom Provider"/>
+      <EventID Qualifiers="0">42</EventID>
+      <TimeCreated SystemTime="2026-01-01T11:30:00+01:00"/>
+    </System>
+    <UserData><Demo xmlns="urn:synthetic-demo">Never displayed</Demo></UserData>
+  </Event>
+</Events>
