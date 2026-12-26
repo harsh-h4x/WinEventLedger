@@ -1,0 +1,15 @@
+$ ../bin/wineventledger -version
+0.1.0
+[exit 0]
+
+$ ../bin/wineventledger examples/synthetic-export.xml
+Events: 3
+Provider groups: 2
+UTC range: 2026-01-01T09:00:00.1234567Z .. 2026-01-01T10:30:00Z
+Event ID 12: 2
+Event ID 42: 1
+Provider Microsoft-Windows-Kernel-General: 2
+  Event ID 12: 2
+Provider redacted-provider-001: 1
+  Event ID 42: 1
+[exit 0]

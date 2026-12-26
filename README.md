@@ -24,6 +24,12 @@ The example is deliberately fictional. Download it from this repository or find 
 
 The real captured output is also saved as [plain text](docs/demo-output.txt).
 
+## Captured synthetic workflow
+
+![WinEventLedger captured command output rendered as a silent terminal replay](assets/synthetic-workflow.gif)
+
+[Static screenshot, exact commands, captured transcript and limitations](docs/synthetic-workflow.md). The animation replays captured CLI output from a local Linux x86_64 run using bundled fictional inputs; it is not a native GUI recording.
+
 ## What's in the report?
 
 - Number of supplied event records.
