@@ -6,7 +6,7 @@
 [![Release](https://img.shields.io/github/v/release/harsh-h4x/WinEventLedger)](https://github.com/harsh-h4x/WinEventLedger/releases)
 [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Understand an export without publishing its payload.** WinEventLedger is a small Go library and CLI for summarizing an explicitly supplied Windows Event Viewer XML export. It counts the exported EventID values globally and within provider groups, and returns the earliest/latest event time converted to UTC. The CLI uses ordinary local files only; there is no live event collection, remote discovery, privilege requirement, network connection, or extraction of private event payloads.
+A Go library and CLI for summarizing a supplied Windows Event Viewer XML export. Counts EventIDs and provider groups and reports the first and last event times in UTC. Reads ordinary local files; does not extract event payloads, collect live events or require elevated privileges.
 
 [Release downloads](https://github.com/harsh-h4x/WinEventLedger/releases) · [Go module documentation](https://pkg.go.dev/github.com/harsh-h4x/WinEventLedger)
 
