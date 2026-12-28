@@ -100,3 +100,10 @@ Source schema reference: [Microsoft Windows Event Schema](https://learn.microsof
 [Contributing](CONTRIBUTING.md) · [Security and limitations](SECURITY.md)
 
 MIT license. Independent early preview; not affiliated with Microsoft and not an enterprise certification.
+
+
+## Interpreting event counts
+
+The bundled synthetic example reports 3 events in 2 provider groups. Its event ID counts add up to the same total: Event ID 12 appears twice and Event ID 42 appears once. The provider counts also add up to 3: Microsoft-Windows-Kernel-General accounts for 2 events, and redacted-provider-001 accounts for 1. The indented event ID lines are nested under their provider, so they break down each provider total rather than adding extra events.
+
+Read these counts as a summary of the export you supplied, not as a severity score or a complete inventory of a machine. A larger count can reflect a longer export window, repeated records, or a provider that writes more often. The UTC range and the [report specification](docs/REPORT.md) give the context needed before comparing two summaries.
