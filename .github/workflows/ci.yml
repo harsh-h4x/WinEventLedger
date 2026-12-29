@@ -23,4 +23,17 @@ jobs:
       - run: go test -race ./...
         if: runner.os == 'Linux'
       - run: go build ./cmd/wineventledger
+      - name: Installed command check
+        shell: bash
+        run: |
+          ROOT="$PWD"
+          mkdir -p "$RUNNER_TEMP/wineventledger-bin" "$RUNNER_TEMP/wineventledger-consumer"
+          GOBIN="$RUNNER_TEMP/wineventledger-bin" go install ./cmd/wineventledger
+          cd "$RUNNER_TEMP/wineventledger-consumer"
+          "$RUNNER_TEMP/wineventledger-bin/wineventledger" "$ROOT/examples/synthetic-export.xml" > report.txt
+          cat report.txt
+          grep -Fx 'Events: 3' report.txt
+          grep -Fx 'Provider groups: 2' report.txt
+          grep -Fx 'Event ID 12: 2' report.txt
+          grep -Fx 'Event ID 42: 1' report.txt
     timeout-minutes: 10
